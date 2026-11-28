@@ -21,3 +21,4 @@ Diretrizes e convenções gerais para trabalhar neste repositório.
 - **Dependências:** não alterar versões fixadas no `package.json` sem solicitação explícita.
 - **Idioma:** manter o conteúdo voltado ao usuário em português (`lang="pt-BR"`).
 - **Verificação:** executar `npm run build` após alterações para garantir que o build passa sem erros.
+
